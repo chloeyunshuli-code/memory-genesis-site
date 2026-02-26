@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Genesis Competition 2026 | Beta Fund</title>
+    <meta
+      name="description"
+      content="Memory Genesis Competition 2026 is a global hackathon with EverMind-AI, AWS, and OpenAI. $80,000+ prize pool plus a Beta Fund investment check up to $50,000."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Julius+Sans+One&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="scanlines"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#hero">Memory Genesis 2026</a>
+      <nav>
+        <a href="#tracks">Tracks</a>
+        <a href="#judges">Judges</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#signup" class="btn btn-mini">Apply</a>
+      </nav>
+    </header>
+
+    <div class="scroll-progress"><span id="scrollBar"></span></div>
+
+    <main>
+      <section class="panel hero reveal" id="hero">
+        <p class="eyebrow">Global Hackathon · EverMind-AI + AWS + OpenAI</p>
+        <div class="hero-org">
+          <p class="org-kicker">organized by</p>
+          <p class="beta-logo">BET<span class="lambda">Λ</span> FUND</p>
+        </div>
+        <h1>backing founders from Day <span class="day-zero">0</span></h1>
+        <p class="lead">
+          Memory Genesis Competition 2026 is a global hackathon in collaboration with EverMind-AI,
+          Amazon Web Services (AWS), and OpenAI. Participants compete for a share of
+          <strong>$80,000+</strong> across three technical tracks.
+        </p>
+        <div class="hero-meta">
+          <span>Global Prize Pool: $80,000+</span>
+          <span>Finals: Apr 4 at Computer History Museum, Mountain View</span>
+          <span>Organizer: Beta Fund</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#signup" class="btn">Apply Now</a>
+          <a href="#rules" class="btn btn-ghost">View Rules</a>
+        </div>
+        <div class="hero-float">
+          <div class="chip">
+            <p>Countdown</p>
+            <strong id="countdown">Loading...</strong>
+          </div>
+          <div class="chip">
+            <p>Event Node</p>
+            <strong>Computer History Museum, Mountain View</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel split reveal" id="tracks">
+        <div>
+          <p class="eyebrow">Competition Tracks</p>
+          <h2>Three Tracks. One Future.</h2>
+          <p class="lead-sm">
+            Build solo or with a team. Choose a track and ship a compelling demo by the final round.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <article class="glass-card">
+            <h3>Agent + Memory</h3>
+            <p>Design intelligent systems that use persistent memory for planning, adaptation, and context recall.</p>
+          </article>
+          <article class="glass-card">
+            <h3>Platform Plugins</h3>
+            <p>Build powerful plugins and integrations that extend memory-native app ecosystems.</p>
+          </article>
+          <article class="glass-card">
+            <h3>OS Infrastructure</h3>
+            <p>Create infrastructure primitives, tooling, and runtime layers for memory-centric operating systems.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel reveal" id="rules">
+        <p class="eyebrow">Prize Design</p>
+        <h2>Compete for a Global $80,000+ Prize Pool</h2>
+        <div class="prize-row">
+          <article class="prize-card">
+            <p>Global Pool</p>
+            <h3>$80,000+</h3>
+          </article>
+          <article class="prize-card">
+            <p>Beta University Bonus</p>
+            <h3>Up to $50,000</h3>
+          </article>
+          <article class="prize-card">
+            <p>Finals Venue</p>
+            <h3>Apr 4</h3>
+          </article>
+        </div>
+        <p class="lead-sm">
+          For the Beta University community, Beta Fund offers an additional dedicated investment check
+          of up to $50,000 for one standout founder or team.
+        </p>
+      </section>
+
+      <section class="panel reveal" id="judges">
+        <div class="head-row">
+          <div>
+            <p class="eyebrow">Review Board</p>
+            <h2>Judges and Leaders Across AI Infrastructure</h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="btn btn-mini btn-ghost" id="prevJudge">Prev</button>
+            <button class="btn btn-mini btn-ghost" id="nextJudge">Next</button>
+          </div>
+        </div>
+        <div class="judge-track" id="judgeTrack">
+          <article class="glass-card judge-card">
+            <h3>Alex Chen</h3>
+            <p>Partner, Frontier AI Fund</p>
+            <span>Agent Systems</span>
+          </article>
+          <article class="glass-card judge-card">
+            <h3>Sophia Patel</h3>
+            <p>Head of Robotics, Autonomous Lab</p>
+            <span>Robotics Platform</span>
+          </article>
+          <article class="glass-card judge-card">
+            <h3>Daniel Wu</h3>
+            <p>CTO, AI Infra Startup</p>
+            <span>Inference Systems</span>
+          </article>
+          <article class="glass-card judge-card">
+            <h3>Mia Rodriguez</h3>
+            <p>Product Lead, Applied AI Studio</p>
+            <span>AI Productization</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel split reveal" id="timeline">
+        <div>
+          <p class="eyebrow">Deadlines & Details</p>
+          <h2>Submission Window and Finals</h2>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item active"><p>Submission Opens</p><strong>Feb 1, 2026</strong></div>
+          <div class="timeline-item"><p>Submission Deadline</p><strong>Mar 16, 2026</strong></div>
+          <div class="timeline-item"><p>Finals Day</p><strong>Apr 4, 2026</strong></div>
+          <div class="timeline-item"><p>Venue</p><strong>Computer History Museum, Mountain View</strong></div>
+        </div>
+      </section>
+
+      <section class="panel reveal" id="organizer">
+        <p class="eyebrow">Organizer</p>
+        <h2>Powered by Beta Fund</h2>
+        <p class="lead-sm">
+          Beta Fund supports early-stage founders and builder communities. For this competition, Beta Fund
+          is creating a direct pathway from hackathon execution to founder backing.
+        </p>
+        <a href="https://www.beta.capital" target="_blank" rel="noreferrer" class="btn btn-ghost">Visit beta.capital</a>
+      </section>
+
+      <section class="panel reveal" id="faq">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common Questions</h2>
+        <div class="faq-wrap">
+          <details class="glass-card">
+            <summary>Who are the collaboration partners?</summary>
+            <p>Memory Genesis Competition 2026 is run with EverMind-AI, Amazon Web Services (AWS), and OpenAI.</p>
+          </details>
+          <details class="glass-card">
+            <summary>What are the key dates?</summary>
+            <p>Submission runs from Feb 1 to Mar 16, 2026. Finals are on Apr 4, 2026 in Mountain View.</p>
+          </details>
+          <details class="glass-card">
+            <summary>Is there a Beta Fund bonus for Beta University teams?</summary>
+            <p>Yes. Beta Fund offers a dedicated investment check of up to $50,000 for a standout founder or team.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="panel reveal" id="signup">
+        <p class="eyebrow">Application</p>
+        <h2>Apply to Memory Genesis Competition 2026</h2>
+        <form class="signup-form" id="signupForm" novalidate>
+          <div class="steps" id="steps"></div>
+
+          <div class="step visible" data-step="1">
+            <label>
+              Full Name
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="you@email.com" />
+            </label>
+          </div>
+
+          <div class="step" data-step="2">
+            <label>
+              Team Name
+              <input type="text" name="team" required placeholder="Team name" />
+            </label>
+            <label>
+              Team Size
+              <input type="number" name="teamSize" min="1" max="6" required placeholder="2" />
+            </label>
+          </div>
+
+          <div class="step" data-step="3">
+            <label>
+              Preferred Track
+              <select name="track" required>
+                <option value="">Select a track</option>
+                <option>Agent + Memory</option>
+                <option>Platform Plugins</option>
+                <option>OS Infrastructure</option>
+              </select>
+            </label>
+            <label>
+              Project Idea
+              <textarea name="idea" rows="4" required placeholder="Describe your concept"></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-ghost" id="prevStep">Back</button>
+            <button type="button" class="btn" id="nextStep">Next</button>
+            <button type="submit" class="btn" id="submitBtn">Submit Application</button>
+          </div>
+          <p class="form-note">Demo mode for now. Backend endpoint can be connected without changing UI.</p>
+          <p class="success" id="successMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Memory Genesis Competition 2026 · Global Finals in Mountain View</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
