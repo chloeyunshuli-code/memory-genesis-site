@@ -4,10 +4,10 @@
   --bg-2: #ebe3d6;
   --text: #1c2a42;
   --muted: #566784;
-  --line: rgba(73, 106, 156, 0.25);
-  --blue: #167fcb;
-  --blue-soft: rgba(22, 127, 203, 0.2);
-  --cyan: #0d9ec7;
+  --line: rgba(105, 81, 142, 0.24);
+  --blue: #5a2e84;
+  --blue-soft: rgba(90, 46, 132, 0.18);
+  --cyan: #7a3eb1;
 }
 
 * {
@@ -25,8 +25,8 @@ body {
   font-family: "Space Grotesk", sans-serif;
   color: var(--text);
   background:
-    radial-gradient(1000px 500px at 20% -10%, rgba(22, 127, 203, 0.22), transparent 55%),
-    radial-gradient(900px 400px at 90% 10%, rgba(13, 158, 199, 0.13), transparent 55%),
+    radial-gradient(1000px 500px at 20% -10%, rgba(90, 46, 132, 0.18), transparent 55%),
+    radial-gradient(900px 400px at 90% 10%, rgba(122, 62, 177, 0.12), transparent 55%),
     linear-gradient(160deg, var(--bg-0), var(--bg-1) 50%, var(--bg-2));
   overflow-x: hidden;
 }
@@ -40,13 +40,13 @@ body {
 }
 
 .noise {
-  background-image: radial-gradient(rgba(76, 117, 179, 0.12) 0.6px, transparent 0.6px);
+  background-image: radial-gradient(rgba(119, 91, 162, 0.1) 0.6px, transparent 0.6px);
   background-size: 3px 3px;
   opacity: 0.2;
 }
 
 .scanlines {
-  background: linear-gradient(to bottom, rgba(61, 95, 142, 0.06) 1px, transparent 1px);
+  background: linear-gradient(to bottom, rgba(97, 72, 136, 0.05) 1px, transparent 1px);
   background-size: 100% 4px;
   opacity: 0.08;
 }
@@ -108,21 +108,21 @@ body {
 main {
   width: min(1140px, calc(100% - 2rem));
   margin: 0 auto;
-  padding-top: 6.5rem;
+  padding-top: 5.9rem;
 }
 
 .panel {
-  min-height: min(92vh, 820px);
-  padding: clamp(1.3rem, 2.8vw, 2rem);
-  margin-bottom: 1.2rem;
+  min-height: auto;
+  padding: clamp(1.1rem, 2.3vw, 1.5rem);
+  margin-bottom: 0.8rem;
   border: 1px solid var(--line);
   border-radius: 26px;
   background:
     linear-gradient(150deg, rgba(252, 249, 244, 0.92), rgba(236, 228, 216, 0.88));
-  box-shadow: inset 0 0 0 1px rgba(126, 163, 219, 0.12), 0 18px 36px rgba(29, 51, 85, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(145, 113, 185, 0.1), 0 18px 36px rgba(61, 38, 89, 0.14);
   display: grid;
   align-content: start;
-  gap: 1rem;
+  gap: 0.8rem;
   position: relative;
   overflow: hidden;
 }
@@ -131,7 +131,7 @@ main {
   content: "";
   position: absolute;
   inset: -30% -10%;
-  background: radial-gradient(circle at var(--spark-x, 20%) var(--spark-y, 30%), rgba(22, 127, 203, 0.14), transparent 35%);
+  background: radial-gradient(circle at var(--spark-x, 20%) var(--spark-y, 30%), rgba(90, 46, 132, 0.12), transparent 35%);
   pointer-events: none;
   opacity: 0.8;
   animation: panelDrift 10s ease-in-out infinite;
@@ -140,6 +140,7 @@ main {
 .hero {
   position: relative;
   overflow: hidden;
+  min-height: min(78vh, 760px);
 }
 
 .hero::after {
@@ -150,7 +151,7 @@ main {
   width: 380px;
   height: 380px;
   border-radius: 999px;
-  background: radial-gradient(circle, rgba(22, 127, 203, 0.26), transparent 64%);
+  background: radial-gradient(circle, rgba(113, 60, 165, 0.22), transparent 64%);
 }
 
 .eyebrow {
@@ -281,9 +282,9 @@ h3 {
   align-items: center;
   justify-content: center;
   border-radius: 11px;
-  border: 1px solid rgba(22, 127, 203, 0.65);
+  border: 1px solid rgba(90, 46, 132, 0.58);
   padding: 0.62rem 1rem;
-  background: linear-gradient(130deg, rgba(24, 122, 195, 0.92), rgba(16, 94, 155, 0.95));
+  background: linear-gradient(130deg, rgba(98, 54, 147, 0.95), rgba(72, 38, 112, 0.95));
   color: #f4fbff;
   text-decoration: none;
   cursor: pointer;
@@ -338,7 +339,7 @@ h3 {
 }
 
 .prize-card {
-  border: 1px solid rgba(70, 138, 204, 0.45);
+  border: 1px solid rgba(115, 77, 166, 0.38);
   border-radius: 16px;
   padding: 1rem;
   background: linear-gradient(160deg, rgba(251, 247, 240, 0.92), rgba(234, 224, 210, 0.92));
@@ -369,38 +370,22 @@ h3 {
   align-items: end;
 }
 
-.carousel-controls {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.judge-track {
+.agenda-list {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(260px, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.8rem;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  padding-bottom: 0.2rem;
 }
 
-.judge-track::-webkit-scrollbar {
-  height: 7px;
+.agenda-item {
+  display: grid;
+  gap: 0.45rem;
 }
 
-.judge-track::-webkit-scrollbar-thumb {
-  background: rgba(67, 122, 193, 0.35);
-  border-radius: 999px;
-}
-
-.judge-card span {
-  display: inline-flex;
-  margin-top: 0.65rem;
-  padding: 0.2rem 0.5rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
+.agenda-time {
   color: var(--cyan);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .timeline-list {
@@ -424,8 +409,8 @@ h3 {
 }
 
 .timeline-item.active {
-  border-color: rgba(13, 158, 199, 0.6);
-  box-shadow: inset 0 0 0 1px rgba(13, 158, 199, 0.2);
+  border-color: rgba(122, 62, 177, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(122, 62, 177, 0.18);
 }
 
 .faq-wrap {
@@ -438,68 +423,27 @@ details summary {
   font-weight: 500;
 }
 
-.signup-form {
+.signup-cta {
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 1rem;
   background: rgba(251, 247, 240, 0.88);
   display: grid;
-  gap: 1rem;
+  gap: 0.85rem;
   animation: floatY 11s ease-in-out infinite;
 }
 
-.steps {
+.signup-actions {
   display: flex;
-  gap: 0.5rem;
-}
-
-.steps span {
-  height: 6px;
-  flex: 1;
-  border-radius: 999px;
-  background: rgba(89, 122, 173, 0.2);
-}
-
-.steps span.current {
-  background: linear-gradient(90deg, var(--blue), var(--cyan));
-}
-
-.step {
-  display: none;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.8rem;
-}
-
-.step.visible {
-  display: grid;
-}
-
-label {
-  display: grid;
-  gap: 0.35rem;
-  color: var(--muted);
-  font-size: 0.91rem;
-}
-
-input,
-select,
-textarea {
-  width: 100%;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 0.62rem 0.72rem;
-  background: rgba(255, 253, 249, 0.95);
-  color: var(--text);
-  font: inherit;
-}
-
-textarea {
-  resize: vertical;
-}
-
-.form-actions {
-  display: flex;
+  flex-wrap: wrap;
   gap: 0.55rem;
+}
+
+.signup-link {
+  color: var(--cyan);
+  text-decoration: none;
+  font-size: 0.95rem;
+  word-break: break-all;
 }
 
 .form-note {
@@ -627,8 +571,7 @@ footer {
   .split,
   .cards-grid,
   .prize-row,
-  .step,
-  .step.visible,
+  .agenda-list,
   .hero-float {
     grid-template-columns: 1fr;
   }
@@ -650,6 +593,6 @@ footer {
   }
 
   main {
-    padding-top: 7.8rem;
+    padding-top: 7rem;
   }
 }

@@ -1,10 +1,10 @@
-# Memory Genesis Competition 2026 Website
+# Beta Hackerthon Website
 
-Premium, scroll-based event website for **Memory Genesis Competition 2026**.
+Premium, scroll-based event website for **Beta Hackerthon**.
 
 ## Stack
 - `index.html` for page structure and content
-- `styles.css` for black/blue futuristic visual system and responsive layout
+- `styles.css` for cream/purple futuristic visual system and responsive layout
 - `app.js` for interactive behavior
 
 ## Implemented widgets
